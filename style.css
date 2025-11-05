@@ -1,0 +1,21 @@
+/*
+Theme Name: Free Calculators Online
+Theme URI: https://freecalculatortools.com
+Author: Amir Shahzad
+Author URI: https://freecalculatortools.com
+Description: Lightweight, responsive WordPress theme for Free Calculators Online — clean starter theme optimized for calculators and tools.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: free-calculators-online
+Tags: custom-background, custom-logo, accessibility-ready, responsive-layout, translation-ready, one-column
+
+Notes:
+- Place this file in the root of your theme folder (e.g. wp-content/themes/free-calculators-online).
+- WordPress reads the header above to register the theme in Admin > Appearance > Themes.
+*/
+
+/* ==========================================================================
+   Reset / Base
+   ========================================================================== */
+/* Use a simple reset to reduce cross-browser differences */
